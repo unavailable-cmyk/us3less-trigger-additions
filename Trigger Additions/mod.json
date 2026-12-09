@@ -1,0 +1,18 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "us3lesscreator.trigger-additions",
+	"name": "Trigger Additions",
+	"version": "v1.0.0",
+	"developer": "Us3lessCreator",
+	"description": "\"Simple\" Geometry Dash mod that adds more triggers to the game. DISCLAIMER: You need this mod active for the triggers to work!",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3",
+		"alphalaneous.editortab_api": ">=v3.0.0-beta.9"
+	}
+}
